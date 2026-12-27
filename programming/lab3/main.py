@@ -32,3 +32,12 @@ while n <= 10:
 
 print("\nЗадание 2 (for-for):", sum_for_for)
 print("Задание 2 (while-while):", sum_while_while)
+
+sum_while_for = 0.0
+n = 1
+while n <= 10:
+    for m in range(1, 11):
+        sum_while_for += (1 / (m ** 2 + n) + 1 / (m + n)) ** 2.5
+    n += 1
+
+print("Задание 2 (while-for):", sum_while_for)
